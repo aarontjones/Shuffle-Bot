@@ -1,0 +1,61 @@
+website worfklow
+
+user information - login details, password, email, etc (maybe spotify ID / account?)
+
+in profile - user can connect their spotify account to their profile
+
+this info when connected is used with the ml model to get recommendations based on their: Top Tracks, Recently Played and Top Genres, and generates a playlist for them to export back to spotify.
+
+
+workflow:
+
+Login / Signup screen - stored Email, Username, Password.
+
+Go onto main page, where they are prompted to connect their spotify account via OAuth - if they already have it linked, its fine, background run to make sure OAuth is active
+
+There is a button called "Recommendation" - Press it to generate up to 5 recommendations of either Artists, Albums or Genres - Click yes or no to add to their recommendation list
+
+Afterwards, 3 playlists are generated, One for similar artists, one for similar Genres, and one for similar albums.
+
+Afterwards, they can click the "Create Recommended Playlist" button somewhere to use ML / AI algorithm to assemble the selected playlist based on these recommendations.
+
+It build the playlist, with a pre-set thumbnail - similar to daylists that spotify has already - and exports it to their account.
+
+Upon generation, it times itself out for 24 hours with a ticking clock - API rate limiting reasoning.
+
+Later on, they can either thumb up or thumb down the created playlist - all stored in their DB.
+
+
+Workflow pt 2 - what to do first
+
+Simple website - with a connect to spotify button - prompts a popup to connect w/ spotify via their API
+
+Train ML model
+
+Test to see if it recommends based on their top artists and tracks
+
+Design DB
+
+DB STUFF:
+
+Login / Signup page
+
+
+
+modify ML model to include good or bad recommendations based on the playlist
+
+Shuffle-Bot - AI powered music player.
+
+
+
+For this project, there will be no locally downloaded music files as it will require permission from artists / labels AND it is too much data to handle on github.
+
+To Simulate these songs, A simple one second loop will play for however long the song is. The songs title and artist name is used, not the artwork for the same reason stated above.
+
+1) Upon app open, there is a music player - with a simple initial screen, that has a button saying "begin"
+
+2) Out of the songs in the list, 5 are chosen as a "taster" - the music is randomly shuffled
+
+3) When listening to a song, The user can "Heart" it - meaning that it adds bias toward that song / artists Genre, Tone, Wavelength (Quiet / Loud), etc. (Similar things in songs)
+
+4) At end of listening session, or via manual override by a button, The ai pops out a playlist locally stored (DO NOT STORE THESE IN GIT - ADD .GITIGNORE)

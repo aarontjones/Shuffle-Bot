@@ -1,0 +1,27 @@
+
+
+Simple Connectivity to Spotify Web API
+
+1) Connect to spotify button
+
+2) If connected - display simple onboarding screen
+
+
+
+
+
+
+
+
+
+Possible Datasets:
+
+Spotify Million Song Dataset - Shrirang Mahajan
+https://www.kaggle.com/datasets/notshrirang/spotify-million-song-dataset
+
+Almost a million songs dataset - Anant Singhal (Most Likely)
+https://www.kaggle.com/datasets/anantsinghal786/almost-million-songs-dataset-2025-16-features
+
+Spotify Dataset with Genres - Shivam Shrivastava
+https://www.kaggle.com/datasets/shivamshrivastava21/spotify-dataset-with-genres
+

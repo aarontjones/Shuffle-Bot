@@ -1,0 +1,27 @@
+{
+  "name": "shuffle-bot",
+  "version": "1.0.0",
+  "description": "Shuffle-Bot (Fourth Project)",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aarontjones/Shuffle-Bot.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/aarontjones/Shuffle-Bot/issues"
+  },
+  "homepage": "https://github.com/aarontjones/Shuffle-Bot#readme",
+  "devDependencies": {
+    "typescript": "^6.0.2"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1"
+  }
+}

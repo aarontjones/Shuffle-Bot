@@ -1,2 +1,3 @@
 # Shuffle-Bot
-An AI-powered Python music player
+Shuffle-Bot (Fourth Project)
+
